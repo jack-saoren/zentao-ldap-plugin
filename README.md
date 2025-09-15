@@ -1,5 +1,5 @@
 # zentao-ldap-plugin
-禅道ldap插件，适用20.x版本，已测试，插件根据https://github.com/luzi2000/zentao-ldap修改
+禅道ldap插件，适用20.x版本，已测试，插件根据 https://github.com/luzi2000/zentao-ldap 修改
 
 ###  禅道20版本插件开发注意事项
 
