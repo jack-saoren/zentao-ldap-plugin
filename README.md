@@ -12,6 +12,7 @@
 + 模块扩展方法：https://www.zentao.net/book/extension-dev/ext-model-1334.html
 
 + 自定义扩展模块无法调用ldap中的config配置，默认是调用的全局config（配置路径config/ext/，但是当调用$this->loadModel('ldap')引用模块后会覆盖全局config，原因不明
++ 需覆盖module/user/model.php中checkNeedModifyPassword方法，避免首次登录修改密码，造成死循环
 
   
 
